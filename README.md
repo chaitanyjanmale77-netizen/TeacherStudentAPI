@@ -194,7 +194,20 @@ TeacherStudentAPI.Api/
 ```
 
 ---
+## 📐 Architecture Diagram
 
+![TeacherStudentAPI Architecture](https://www.plantuml.com/plantuml/svg/~hPASTE_YOUR_HEX_HERE)
+
+<details>
+<summary>View PlantUML source</summary>
+
+```plantuml
+@startuml TeacherStudentAPI_Architecture
+' ... full diagram source ...
+@enduml
+```
+
+</details>
 # ✨ Key Features
 
 ## Domain Model
