@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "pgl653g7xHjWrFcS3bjlcCqVZZJEdEf78BMBniViM3U=",
+  "Source": "TeacherStudentAPI.Api",
+  "BasePath": "_content/TeacherStudentAPI.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

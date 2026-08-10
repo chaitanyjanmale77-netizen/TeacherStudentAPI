@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\TeacherStudentAPI.Api.props" />
+</Project>
